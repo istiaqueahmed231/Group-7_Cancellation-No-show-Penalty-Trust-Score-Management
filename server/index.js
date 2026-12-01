@@ -240,6 +240,7 @@ app.get('/api/bookings/my', requireAuth(), async (req, res) => {
              WHERE b.user_id = $3
              ORDER BY t.departure_time DESC, b.id DESC`,
             [cutoffMins, cutoffMins + lateWindowMins, userId]
+            // hdhdh
         );
 
         for (const b of bookings) {
